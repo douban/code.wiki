@@ -56,20 +56,29 @@ ln -s /usr/local/lib/libmemcached.so.11 /usr/lib/libmemcached.so.11
 部署code
 =====================================
 git clone https://github.com/douban/code.git
+
 cd code
+
 mysql -uroot -e 'create database valentine;'
+
 mysql -uroot -D valentine < vilya/databases/schema.sql
+
 virtualenv venv --python=python2.7
+
 cd venv
+
 source ./bin/activate venv
 
 
 
 pip install cython
+
 pip install -U setuptools
+
 easy_install distribute==0.6.28
 
 yum install bzip2-devel
+
 cp /usr/lib/python2.6/lib-dynload/bz2.so /usr/local/lib/python2.7/.
 
 pip install -e "git+https://github.com/qingfeng/misaka.git@2fbe52692e8f304eea9d8925fd2a857916ff0ea5#egg=misaka-1.0.3"
