@@ -10,6 +10,7 @@ yum install -y mysql mysql-server mysql-devel git python-devel memcached
 安装python2.7
 =====================
 wget  https://www.python.org/ftp/python/2.7.5/Python-2.7.5.tar.bz2  --no-check-certificate
+
 tar xvf Python-2.7.5.tar.bz2
 cd Python-2.7.5
 ./configure --prefix=/usr/local
@@ -19,6 +20,7 @@ make && make altinstall
 easy_install包
 ====================================
 wget https://pypi.python.org/packages/source/d/distribute/distribute-0.6.49.tar.gz --no-check-certificate
+
 tar xf distribute-0.6.49.tar.gz
 cd distribute-0.6.49
 python2.7 setup.py install
@@ -34,6 +36,7 @@ easy_install pip
 =====================================
 pip install mime python-magic
 wget  https://github.com/xtao/douban-patched/raw/master/libmemcached-douban-1.0.18.tar.gz --no-check-certificate
+
 tar zxf libmemcached-douban-1.0.18.tar.gz
 cd libmemcached-1.0.18
 ./configure && make && sudo make install
